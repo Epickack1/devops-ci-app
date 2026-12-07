@@ -64,9 +64,9 @@ jobs:
   image:
     needs: test
     runs-on: ubuntu-latest
-    # Учебный инцидент. В первом запуске отсутствует packages: write.
     permissions:
       contents: read
+      packages: write
 
     steps:
       - name: Checkout
