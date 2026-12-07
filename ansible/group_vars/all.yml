@@ -1,0 +1,7 @@
+---
+app_image: ghcr.io/epickack1/devops-ci-app
+app_tag: "954dcf0f753679044eb1e7158c76d8cbcb9f49d9"
+app_container_name: devops-ci-app
+app_host_port: 5000
+app_internal_port: 5000
+ssh_bootstrap_user: vsevolod
